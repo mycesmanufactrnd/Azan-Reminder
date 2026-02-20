@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Azan Reminder",
+  "version": "1.0",
+  "action": {
+    "default_popup": "popup/popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": [
+    "storage",
+    "alarms",
+    "notifications"
+  ],
+  "host_permissions": [
+    "https://www.e-solat.gov.my/*"
+  ]
+}
+

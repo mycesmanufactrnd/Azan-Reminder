@@ -1,0 +1,283 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Body Background */
+/* Body Background */
+body {
+  width: 320px;
+  height: 480px;        
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(
+    180deg,
+    #0F1C2E 0%,
+    #16283D 50%,
+    #0B1422 100%
+  );
+
+  color: #E0E1DD;
+}
+
+/* Bottom Bronze Glow */
+body::before {
+  content: "";
+  position: absolute;
+  bottom: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 400px;
+  height: 300px;
+  background: radial-gradient(
+    circle,
+    rgba(198, 167, 94, 0.25) 0%,
+    rgba(198, 167, 94, 0.05) 40%,
+    transparent 70%
+  );
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+/* Gold Sand Particles + Shimmer + Drift */
+body::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  background-size: 150px 300px;
+
+  background-image:
+    radial-gradient(1px 1px at 5% 10%, rgba(198,167,94,0.9), transparent),
+    radial-gradient(1px 1px at 10% 20%, rgba(198,167,94,0.8), transparent),
+    radial-gradient(1px 1px at 15% 30%, rgba(198,167,94,0.7), transparent),
+    radial-gradient(1px 1px at 20% 40%, rgba(198,167,94,0.9), transparent),
+    radial-gradient(1px 1px at 25% 50%, rgba(198,167,94,0.8), transparent),
+    radial-gradient(1px 1px at 30% 60%, rgba(198,167,94,0.7), transparent),
+    radial-gradient(1px 1px at 35% 70%, rgba(198,167,94,0.9), transparent),
+    radial-gradient(1px 1px at 40% 10%, rgba(198,167,94,0.8), transparent),
+    radial-gradient(1px 1px at 45% 25%, rgba(198,167,94,0.7), transparent),
+    radial-gradient(1px 1px at 50% 35%, rgba(198,167,94,0.9), transparent),
+    radial-gradient(1px 1px at 55% 45%, rgba(198,167,94,0.8), transparent),
+    radial-gradient(1px 1px at 60% 55%, rgba(198,167,94,0.7), transparent),
+    radial-gradient(1px 1px at 65% 65%, rgba(198,167,94,0.9), transparent),
+    radial-gradient(1px 1px at 70% 75%, rgba(198,167,94,0.8), transparent),
+    radial-gradient(1px 1px at 75% 85%, rgba(198,167,94,0.7), transparent),
+    radial-gradient(1px 1px at 80% 15%, rgba(198,167,94,0.9), transparent),
+    radial-gradient(1px 1px at 85% 25%, rgba(198,167,94,0.8), transparent),
+    radial-gradient(1px 1px at 90% 35%, rgba(198,167,94,0.7), transparent),
+    radial-gradient(1px 1px at 95% 45%, rgba(198,167,94,0.9), transparent),
+    radial-gradient(1px 1px at 5% 60%, rgba(198,167,94,0.8), transparent),
+    radial-gradient(1px 1px at 10% 70%, rgba(198,167,94,0.7), transparent),
+    radial-gradient(1px 1px at 15% 80%, rgba(198,167,94,0.9), transparent),
+    radial-gradient(1px 1px at 20% 15%, rgba(198,167,94,0.8), transparent),
+    radial-gradient(1px 1px at 25% 25%, rgba(198,167,94,0.7), transparent),
+    radial-gradient(1px 1px at 30% 35%, rgba(198,167,94,0.9), transparent),
+    radial-gradient(1px 1px at 35% 45%, rgba(198,167,94,0.8), transparent),
+    radial-gradient(1px 1px at 40% 55%, rgba(198,167,94,0.7), transparent),
+    radial-gradient(1px 1px at 45% 65%, rgba(198,167,94,0.9), transparent),
+    radial-gradient(1px 1px at 50% 75%, rgba(198,167,94,0.8), transparent),
+    radial-gradient(1px 1px at 55% 85%, rgba(198,167,94,0.7), transparent),
+    radial-gradient(1px 1px at 60% 20%, rgba(198,167,94,0.9), transparent),
+    radial-gradient(1px 1px at 65% 30%, rgba(198,167,94,0.8), transparent),
+    radial-gradient(1px 1px at 70% 40%, rgba(198,167,94,0.7), transparent),
+    radial-gradient(1px 1px at 75% 50%, rgba(198,167,94,0.9), transparent),
+    radial-gradient(1px 1px at 80% 60%, rgba(198,167,94,0.8), transparent),
+    radial-gradient(1px 1px at 85% 70%, rgba(198,167,94,0.7), transparent),
+    radial-gradient(1px 1px at 90% 80%, rgba(198,167,94,0.9), transparent),
+    radial-gradient(1px 1px at 95% 90%, rgba(198,167,94,0.8), transparent);
+
+  animation: goldDrift 35s linear infinite,
+             shimmer 4s ease-in-out infinite alternate;
+}
+
+@keyframes goldDrift {
+  from { transform: translateY(0px); }
+  to   { transform: translateY(-150px); }
+}
+
+@keyframes shimmer {
+  from { opacity: 0.6; }
+  to   { opacity: 1; }
+}
+
+/* Main Container */
+.container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+}
+
+
+@keyframes goldDrift {
+  from {
+    transform: translateY(0px);
+  }
+  to {
+    transform: translateY(-150px);
+  }
+}
+
+@keyframes shimmer {
+  from {
+    opacity: 0.6;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Main Container */
+.container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.header h2 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+#settingsBtn {
+  background: transparent;
+  border: none;
+  color: #C6A75E;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* Current Prayer Card */
+.current-prayer {
+  text-align: center;
+  padding: 20px;
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.12);   /* increase opacity */
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+
+  margin-bottom: 25px;
+}
+
+.current-prayer {
+  text-align: center;
+  padding: 20px;
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.12);    /* semi-transparent glass */
+  backdrop-filter: blur(12px);               /* soft blur */
+  border: 1px solid rgba(198, 167, 94, 0.25); /* subtle gold border */
+  box-shadow: 0 4px 15px rgba(198, 167, 94, 0.1); /* soft golden glow */
+
+  margin-bottom: 25px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Shimmer effect inside the card */
+.current-prayer::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(198,167,94,0.08) 0%, transparent 80%);
+  animation: cardShimmer 6s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes cardShimmer {
+  from { transform: rotate(0deg) translateX(0); opacity: 0.7; }
+  to   { transform: rotate(360deg) translateX(20px); opacity: 0.4; }
+}
+
+
+.current-prayer h1 {
+  font-size: 28px;
+  margin: 10px 0;
+  color: #C6A75E;
+}
+
+.current-prayer span {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* Prayer List */
+.prayer-list {
+  margin-bottom: 20px;
+}
+
+.prayer-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+
+  background-color: rgba(255, 255, 255, 0.08); /* glass-like */
+  backdrop-filter: blur(8px);
+  border-left: 2px solid rgba(198,167,94,0.15);
+  transition: 0.2s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.prayer-item.active {
+  background-color: rgba(198, 167, 94, 0.15);
+  border-left: 4px solid #C6A75E;
+  box-shadow: 0 2px 12px rgba(198,167,94,0.15); /* subtle active glow */
+}
+
+.prayer-item::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(198,167,94,0.06) 0%, transparent 80%);
+  animation: cardShimmer 8s linear infinite alternate;
+  pointer-events: none;
+}
+
+
+.prayer-item:hover {
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.prayer-item.active {
+  background-color: rgba(198, 167, 94, 0.15);
+  border-left: 4px solid #C6A75E;
+}
+
+/* Location Dropdown */
+.location select {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+
+  background-color: #415A77;
+  color: #E0E1DD;
+  font-size: 13px;
+}

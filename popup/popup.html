@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Prayer Time</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+      <h2>Prayer Time</h2>
+      <button id="settingsBtn">⚙</button>
+    </div>
+
+    <!-- Current Prayer -->
+    <div class="current-prayer">
+      <p>Current Prayer</p>
+      <h1 id="currentPrayer">Maghrib</h1>
+      <span id="currentTime">7:23 PM</span>
+    </div>
+
+    <!-- Prayer List -->
+    <div class="prayer-list">
+      <div class="prayer-item">
+        <span>Fajr</span>
+        <span>5:45 AM</span>
+      </div>
+
+      <div class="prayer-item">
+        <span>Dhuhr</span>
+        <span>1:12 PM</span>
+      </div>
+
+      <div class="prayer-item">
+        <span>Asr</span>
+        <span>4:35 PM</span>
+      </div>
+
+      <div class="prayer-item active">
+        <span>Maghrib</span>
+        <span>7:23 PM</span>
+      </div>
+
+      <div class="prayer-item">
+        <span>Isha</span>
+        <span>8:40 PM</span>
+      </div>
+    </div>
+
+    <!-- Location -->
+    <div class="location">
+      <select id="locationSelect">
+        <option>Kuala Lumpur</option>
+        <option>Johor Bahru</option>
+        <option>Penang</option>
+      </select>
+    </div>
+
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
+
+
